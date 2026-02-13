@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&display=swap');
+*{
+      font-family: "Martel Sans", sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+}
+body{
+    background: #e3f2fd;
+}
+
+.container{
+    position: relative;
+    max-width: 480px;
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    margin: 85px auto 0;
+    border-radius: 8px;
+}
+.container .input-field{
+    position: relative;
+    height:64px ;
+    width: 100%;
+}
+.input-field textarea{
+    height: 100%;
+    width: 100%;
+    padding: 18px 45px 18px 15px;
+    font-size: 18px;
+    font-weight: 400;
+    outline: none;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    resize: none;
+}
+textarea:focus{
+    border-color: #4070f4;
+}
+textarea::-webkit-scrollbar{
+    display: none;
+}
+.input-field .note-icon{
+    position: absolute;
+    top: 20%;
+    right: 15px;
+    pointer-events: none;
+    font-size: 24px;
+    color: #707070;
+}
+.input-field textarea:focus ~.note-icon{
+    color: #4070f4;
+}
+.container .todolist{
+max-height: 380px;
+overflow-y: auto;
+padding-right: 10px;
+}
+
+.todolist .list{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    background-color: #f2f2f2;
+    padding: 20px 15px ;
+    border-radius: 8px;
+    position: relative;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.todolist input{
+    height: 16px;
+    min-width: 16px;
+    accent-color: #4070f4;
+    pointer-events: none;
+    margin-bottom: 2px;
+}
+.list .task{
+    margin: 0 30px 0 25px;
+    word-break: break-all;
+}
+.todolist input:checked ~ .task{
+    text-decoration: line-through;
+}
+.list i{
+ position: absolute;
+    top: 50%;
+    right: 15px;
+    font-size: 20px;
+    color: #707070;
+    padding: 5px;
+    /* transition: all 0.5s ease; */
+    opacity: 0.6;
+    transform: translateY(-50%);
+    display: none;
+}
+.todolist .list:hover i{
+    display: inline-flex;
+}
+.list i:hover {
+    opacity:1;
+}
+.pending-task{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+.pending-task span{
+    color: #333;
+}
+.clear-button{
+    padding: 6px 12px;
+    outline: none;
+    border:none;
+    background: #4070f4;
+    color: #fff;
+    border-radius: 4px;
+    transition: all 0.5s ease;
+    white-space: nowrap;
+cursor: pointer;}
+.clear-button:hover{
+    background: #0e4bf1;
+}
+@media screen and (max-width: 350px) {
+    .container{
+        padding: 25px  10px;
+    }
+}
